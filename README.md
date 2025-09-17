@@ -22,7 +22,7 @@ Clone the repository:
 
 Bash
 
-git clone https://github.com/your-username/my-first-fastapi-server.git
+git clone https://github.com/palabra17/my-first-api.git
 cd my-first-fastapi-server
 Set up the environment:
 
